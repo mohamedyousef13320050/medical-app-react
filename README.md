@@ -61,4 +61,6 @@ db.json         json-server database (doctors + appointments)
 
 ## Deployment
 
-The app runs locally with json-server as the API (see the run instructions above). To deploy it publicly, host the API first, set `VITE_API_URL` (see `.env.example`), then deploy the frontend to a static host such as Vercel or Netlify.
+Live demo (GitHub Pages): https://mohamedyousef13320050.github.io/medical-app-react/
+
+Locally the app talks to json-server via Axios (see above). The public demo has no json-server, so `src/services/api.js` falls back to bundled doctor data and localStorage appointments there — browsing, search, filtering and booking CRUD all work in the browser. Set `VITE_API_URL` (see `.env.example`) to point the frontend at a hosted API instead.
