@@ -33,6 +33,10 @@ const router = createBrowserRouter([
       { path: "*", element: <NotFound /> },
     ],
   },
-]);
+], {
+  // On GitHub Pages the app lives under /medical-app-react/;
+  // Vite sets BASE_URL from the build base, locally it is "/".
+  basename: import.meta.env.BASE_URL,
+});
 
 export default router;
